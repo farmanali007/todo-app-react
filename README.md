@@ -2,6 +2,11 @@
 
 A beginner-friendly **todo list** built with **React** (JSX, functional components only), **Vite**, and simple CSS. No Redux, no TypeScript.
 
+## Author & portfolio
+
+This project is maintained by **Farman Ali** (Software Engineer & full-stack developer).  
+**Portfolio:** [farmanaly.vercel.app](https://farmanaly.vercel.app/) — projects, blog, and contact.
+
 ## Features
 
 | Feature | Description |
