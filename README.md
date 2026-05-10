@@ -1,10 +1,58 @@
-# Todo App (React + Vite)
+# React Todo App
 
-Implementation is on branch **`feature/todo-app-mvp`**. Merge that branch (via pull request) to get the full source and documentation on `master`.
+A beginner-friendly **todo list** built with **React** (JSX, functional components only), **Vite**, and simple CSS. No Redux, no TypeScript.
 
-After checkout:
+## Features
+
+| Feature | Description |
+|--------|-------------|
+| **CRUD** | Add, edit, delete todos |
+| **Complete** | Toggle done / not done |
+| **Filters** | All, Completed, Pending |
+| **Persistence** | Saves to `localStorage` so todos survive refresh |
+| **Empty states** | Helpful messages when there are no todos or no filter matches |
+
+## Tech stack
+
+- [React 19](https://react.dev/) — `useState`, `useEffect`
+- [Vite](https://vite.dev/) — fast dev server and build
+- ESLint — `npm run lint`
+
+## Getting started
+
+**Requirements:** [Node.js](https://nodejs.org/) 18 or newer.
 
 ```bash
-git checkout feature/todo-app-mvp
-npm install && npm run dev
+npm install
+npm run dev
 ```
+
+Then open the URL printed in the terminal (often `http://localhost:5173`).
+
+### Other commands
+
+```bash
+npm run build    # production build → dist/
+npm run preview  # preview production build locally
+npm run lint     # eslint
+```
+
+## Project structure
+
+```text
+src/
+├── components/
+│   ├── TodoForm.jsx       # Add new todos
+│   ├── TodoItem.jsx       # One row: edit, delete, complete
+│   ├── TodoList.jsx       # List + empty state
+│   └── FilterButtons.jsx  # Filter controls
+├── App.jsx                # Shared state + localStorage sync
+├── App.css
+└── main.jsx               # App entry (createRoot)
+```
+
+State for the todo list and active filter lives in `App.jsx`. Components receive `setTodos` / `setFilter` and define handlers next to the UI that uses them.
+
+## License
+
+MIT
